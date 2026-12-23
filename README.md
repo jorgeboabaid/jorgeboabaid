@@ -2,6 +2,8 @@
 
 I am co-founder and managing director of [Plantz](https://plantz.pt), a frozen plant-based food company in Portugal. I am not a software engineer by training. I build the tools I need, for the company and for myself, with AI coding assistants.
 
+I put these projects on GitHub together, on 23 December 2026. All except plantz-conflict-check were already in use on my own computer, so the history you see here starts late.
+
 ## Work
 
 - [plantz-conflict-check](https://github.com/jorgeboabaid/plantz-conflict-check) tests how well a method spots store texts that contradict each other, in three languages.
